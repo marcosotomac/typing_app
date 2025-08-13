@@ -1,0 +1,174 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* Industrial masculine color palette */
+  --color-charcoal: #2a2a2a;
+  --color-steel: #404040;
+  --color-concrete: #666666;
+  --color-ash: #999999;
+  --color-smoke: #cccccc;
+  --color-paper: #f8f8f8;
+  --color-correct: #4a5c3a;
+  --color-error: #8b4444;
+
+  /* Added smooth theme variables */
+  --bg-primary: var(--color-paper);
+  --border-color: var(--color-smoke);
+
+  --background: var(--color-paper);
+  --foreground: var(--color-charcoal);
+  --card: var(--color-paper);
+  --card-foreground: var(--color-charcoal);
+  --popover: var(--color-paper);
+  --popover-foreground: var(--color-charcoal);
+  --primary: var(--color-charcoal);
+  --primary-foreground: var(--color-paper);
+  --secondary: var(--color-concrete);
+  --secondary-foreground: var(--color-paper);
+  --muted: var(--color-smoke);
+  --muted-foreground: var(--color-concrete);
+  --accent: var(--color-steel);
+  --accent-foreground: var(--color-paper);
+  --destructive: var(--color-error);
+  --destructive-foreground: var(--color-paper);
+  --border: var(--color-smoke);
+  --input: var(--color-smoke);
+  --ring: var(--color-concrete);
+  --chart-1: var(--color-charcoal);
+  --chart-2: var(--color-steel);
+  --chart-3: var(--color-concrete);
+  --chart-4: var(--color-ash);
+  --chart-5: var(--color-smoke);
+  --radius: 0rem;
+  --sidebar: var(--color-paper);
+  --sidebar-foreground: var(--color-charcoal);
+  --sidebar-primary: var(--color-charcoal);
+  --sidebar-primary-foreground: var(--color-paper);
+  --sidebar-accent: var(--color-concrete);
+  --sidebar-accent-foreground: var(--color-paper);
+  --sidebar-border: var(--color-smoke);
+  --sidebar-ring: var(--color-concrete);
+}
+
+.dark {
+  /* Dark mode with same industrial palette */
+  --color-charcoal: #f8f8f8;
+  --color-steel: #cccccc;
+  --color-concrete: #999999;
+  --color-ash: #666666;
+  --color-smoke: #404040;
+  --color-paper: #1a1a1a;
+  --color-correct: #6b8e5a;
+  --color-error: #b85c5c;
+
+  /* Updated dark mode theme variables */
+  --bg-primary: var(--color-paper);
+  --border-color: var(--color-smoke);
+
+  --background: var(--color-paper);
+  --foreground: var(--color-charcoal);
+  --card: var(--color-paper);
+  --card-foreground: var(--color-charcoal);
+  --popover: var(--color-paper);
+  --popover-foreground: var(--color-charcoal);
+  --primary: var(--color-charcoal);
+  --primary-foreground: var(--color-paper);
+  --secondary: var(--color-concrete);
+  --secondary-foreground: var(--color-paper);
+  --muted: var(--color-smoke);
+  --muted-foreground: var(--color-concrete);
+  --accent: var(--color-steel);
+  --accent-foreground: var(--color-paper);
+  --destructive: var(--color-error);
+  --destructive-foreground: var(--color-paper);
+  --border: var(--color-smoke);
+  --input: var(--color-smoke);
+  --ring: var(--color-concrete);
+  --chart-1: var(--color-charcoal);
+  --chart-2: var(--color-steel);
+  --chart-3: var(--color-concrete);
+  --chart-4: var(--color-ash);
+  --chart-5: var(--color-smoke);
+  --sidebar: var(--color-paper);
+  --sidebar-foreground: var(--color-charcoal);
+  --sidebar-primary: var(--color-charcoal);
+  --sidebar-primary-foreground: var(--color-paper);
+  --sidebar-accent: var(--color-concrete);
+  --sidebar-accent-foreground: var(--color-paper);
+  --sidebar-border: var(--color-smoke);
+  --sidebar-ring: var(--color-concrete);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 2px);
+  --radius-md: var(--radius);
+  --radius-lg: calc(var(--radius) + 2px);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  /* Updated font variables for new fonts */
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+    /* Added smooth transitions to all elements */
+    transition: color 0.3s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+      border-color 0.3s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  body {
+    /* Added smooth background transition */
+    @apply text-foreground font-light;
+    background-color: var(--color-paper);
+    min-height: 100vh;
+    transition: background-color 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  /* Added smooth scrolling */
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* Enhanced selection styling */
+  ::selection {
+    background-color: var(--color-charcoal);
+    color: var(--color-paper);
+  }
+}
